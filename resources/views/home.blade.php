@@ -970,7 +970,7 @@
                     <h3>Leading Valve Manufacturer</h3>
                     <p>ABS Valves & Controls is a premier manufacturer of industrial valves, recognized for precision
                         engineering, reliability, and adherence to international quality standards.</p>
-                    <p>Our state-of-the-art manufacturing facility in Navi Mumbai produces a comprehensive range of
+                    <p>Our state-of-the-art manufacturing facility in Mumbai produces a comprehensive range of
                         valves including Butterfly, Ball, Gate, Globe, Check, and Cryogenic valves for diverse
                         industrial applications.</p>
 
