@@ -112,8 +112,16 @@
 
                             <li><a href="/industries-served" style="text-decoration: none">INDUSTRIES SERVED </a></li>
                             <li><a href="/facilities" style="text-decoration: none">FACILITIES</a></li>
-                            {{-- <li><a href="{{ asset('Asset/pdf/catalogue.pdf') }}" download="Catalogue"
-                                    style="text-decoration: none">CATALOGUE</a></li> --}}
+                            <li class="dropdown"><a href="#" style="text-decoration: none">CERTIFICATE</a>
+                                <ul class="dropdown-menu">
+                                    <li class="dropdown-submenu"><a href="{{ asset('Asset/pdf/ISO.pdf') }}"
+                                            target="_blank" style="text-decoration: none">ISO CERTIFICATE</a></li>
+                                    <li class="dropdown-submenu"><a href="{{ asset('Asset/pdf/MSME.pdf') }}"
+                                            target="_blank" style="text-decoration: none">MSME CERTIFICATE</a></li>
+                                    <li class="dropdown-submenu"><a href="{{ asset('Asset/pdf/GST.pdf') }}"
+                                            target="_blank" style="text-decoration: none">GST CERTIFICATE</a></li>
+                                </ul>
+                            </li>
                             <li><a href="/#contact-us" style="text-decoration: none">CONTACT US</a></li>
                         </ul>
                     </nav>

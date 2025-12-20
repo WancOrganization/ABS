@@ -929,10 +929,7 @@
                         <h3 class="fw-semibold" style="font-family: verdana; color:#ffdd00">
                             IN HOUSE TESTING FACILITY
                         </h3>
-
                     </div>
-
-                    <!-- end: Captions -->
                 </div>
             </div>
         </div>
